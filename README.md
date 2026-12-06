@@ -94,10 +94,9 @@ Let the journey begin! 🚀
 - [x] **Day 67:** PostgreSQL CRUD App with SQLx + Actix-Web
 - [x] **Day 68:** Todo App with Actix-Web + PostgreSQL (Full CRUD)
 - [x] **Day 69:** Blog API Backend (Posts, Comments, Categories)
-- [ ] **Day 70:** E-Commerce Backend with Actix-Web + PostgreSQL
+- [x] **Day 70:** E-Commerce Backend with Actix-Web + PostgreSQL
 
 ### Phase 8: Full-Stack & Ecosystem
-- [ ] **Day 71:** Hello Yew App
 - [ ] **Day 72:** Frontend Todo List (Yew + REST API)
 - [ ] **Day 73:** Weather Dashboard (Yew + External API)
 - [ ] **Day 74:** Chat Frontend UI with Yew
