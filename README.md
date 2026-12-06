@@ -97,9 +97,9 @@ Let the journey begin! 🚀
 - [x] **Day 70:** E-Commerce Backend with Actix-Web + PostgreSQL
 
 ### Phase 8: Full-Stack & Ecosystem
-- [ ] **Day 72:** Frontend Todo List (Yew + REST API)
-- [ ] **Day 73:** Weather Dashboard (Yew + External API)
-- [ ] **Day 74:** Chat Frontend UI with Yew
+- [x] **Day 72:** Frontend Todo List (Yew + REST API)
+- [x] **Day 73:** Weather Dashboard (Yew + External API)
+- [x] **Day 74:** Chat Frontend UI with Yew
 - [ ] **Day 75:** Admin Dashboard UI with Yew
 - [ ] **Day 76:** Unit & Integration Testing Suite
 - [ ] **Day 77:** Async Web Fetcher (Tokio + Reqwest)
