@@ -100,7 +100,7 @@ Let the journey begin! 🚀
 - [x] **Day 72:** Frontend Todo List (Yew + REST API)
 - [x] **Day 73:** Weather Dashboard (Yew + External API)
 - [x] **Day 74:** Chat Frontend UI with Yew
-- [ ] **Day 75:** Admin Dashboard UI with Yew
+- [x] **Day 75:** Admin Dashboard UI with Yew
 - [ ] **Day 76:** Unit & Integration Testing Suite
 - [ ] **Day 77:** Async Web Fetcher (Tokio + Reqwest)
 - [ ] **Day 78:** Command-Line Progress Bar (with indicatif)
