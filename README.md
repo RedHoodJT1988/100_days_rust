@@ -101,7 +101,7 @@ Let the journey begin! 🚀
 - [x] **Day 73:** Weather Dashboard (Yew + External API)
 - [x] **Day 74:** Chat Frontend UI with Yew
 - [x] **Day 75:** Admin Dashboard UI with Yew
-- [ ] **Day 76:** Unit & Integration Testing Suite
+- [x] **Day 76:** Unit & Integration Testing Suite
 - [ ] **Day 77:** Async Web Fetcher (Tokio + Reqwest)
 - [ ] **Day 78:** Command-Line Progress Bar (with indicatif)
 - [ ] **Day 79:** Text Adventure Game (CLI RPG)
