@@ -103,7 +103,7 @@ Let the journey begin! 🚀
 - [x] **Day 75:** Admin Dashboard UI with Yew
 - [x] **Day 76:** Unit & Integration Testing Suite
 - [x] **Day 77:** Async Web Fetcher (Tokio + Reqwest)
-- [ ] **Day 78:** Command-Line Progress Bar (with indicatif)
+- [x] **Day 78:** Command-Line Progress Bar (with indicatif)
 - [ ] **Day 79:** Text Adventure Game (CLI RPG)
 - [ ] **Day 80:** Markdown to HTML Converter (Rust CLI Tool)
 
