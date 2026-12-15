@@ -104,8 +104,8 @@ Let the journey begin! 🚀
 - [x] **Day 76:** Unit & Integration Testing Suite
 - [x] **Day 77:** Async Web Fetcher (Tokio + Reqwest)
 - [x] **Day 78:** Command-Line Progress Bar (with indicatif)
-- [ ] **Day 79:** Text Adventure Game (CLI RPG)
-- [ ] **Day 80:** Markdown to HTML Converter (Rust CLI Tool)
+- [x] **Day 79:** Text Adventure Game (CLI RPG)
+- [x] **Day 80:** Markdown to HTML Converter (Rust CLI Tool)
 
 ### Phase 9: Automation & Interactivity
 - [ ] **Day 81:** Real-Time File Watcher (notify Crate)
