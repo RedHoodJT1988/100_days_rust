@@ -108,7 +108,7 @@ Let the journey begin! 🚀
 - [x] **Day 80:** Markdown to HTML Converter (Rust CLI Tool)
 
 ### Phase 9: Automation & Interactivity
-- [ ] **Day 81:** Real-Time File Watcher (notify Crate)
+- [x] **Day 81:** Real-Time File Watcher (notify Crate)
 - [ ] **Day 82:** Interactive Quiz Engine (CSV-Based Quiz Game)
 - [ ] **Day 83:** Encrypted Notes Manager (AES Secure CLI)
 - [ ] **Day 84:** Generative ASCII Art Tool
