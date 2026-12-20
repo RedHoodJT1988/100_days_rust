@@ -111,7 +111,7 @@ Let the journey begin! 🚀
 - [x] **Day 81:** Real-Time File Watcher (notify Crate)
 - [x] **Day 82:** Interactive Quiz Engine (CSV-Based Quiz Game)
 - [x] **Day 83:** Encrypted Notes Manager (AES Secure CLI)
-- [ ] **Day 84:** Generative ASCII Art Tool
+- [x] **Day 84:** Generative ASCII Art Tool
 - [ ] **Day 85:** Git Commit Message Helper
 - [ ] **Day 86:** Time Zone Converter CLI (with chrono-tz)
 - [ ] **Day 87:** YouTube Audio Downloader (via yt-dlp + Rust CLI)
