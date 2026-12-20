@@ -115,7 +115,7 @@ Let the journey begin! 🚀
 - [x] **Day 85:** Git Commit Message Helper
 - [x] **Day 86:** Time Zone Converter CLI (with chrono-tz)
 - [x] **Day 87:** YouTube Audio Downloader (via yt-dlp + Rust CLI)
-- [ ] **Day 88:** CSV to JSON Converter Tool (with Serde)
+- [x] **Day 88:** CSV to JSON Converter Tool (with Serde)
 - [ ] **Day 89:** Static Site Generator (Markdown -> HTML)
 - [ ] **Day 90:** Conway's Game of Life (Terminal Grid Simulation)
 
