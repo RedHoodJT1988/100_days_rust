@@ -113,7 +113,7 @@ Let the journey begin! 🚀
 - [x] **Day 83:** Encrypted Notes Manager (AES Secure CLI)
 - [x] **Day 84:** Generative ASCII Art Tool
 - [x] **Day 85:** Git Commit Message Helper
-- [ ] **Day 86:** Time Zone Converter CLI (with chrono-tz)
+- [x] **Day 86:** Time Zone Converter CLI (with chrono-tz)
 - [ ] **Day 87:** YouTube Audio Downloader (via yt-dlp + Rust CLI)
 - [ ] **Day 88:** CSV to JSON Converter Tool (with Serde)
 - [ ] **Day 89:** Static Site Generator (Markdown -> HTML)
