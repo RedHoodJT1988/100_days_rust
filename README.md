@@ -116,7 +116,7 @@ Let the journey begin! 🚀
 - [x] **Day 86:** Time Zone Converter CLI (with chrono-tz)
 - [x] **Day 87:** YouTube Audio Downloader (via yt-dlp + Rust CLI)
 - [x] **Day 88:** CSV to JSON Converter Tool (with Serde)
-- [ ] **Day 89:** Static Site Generator (Markdown -> HTML)
+- [x] **Day 89:** Static Site Generator (Markdown -> HTML)
 - [ ] **Day 90:** Conway's Game of Life (Terminal Grid Simulation)
 
 ### Phase 10: The Grand Finale
